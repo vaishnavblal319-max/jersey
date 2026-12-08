@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Kit House — Custom Football Jersey Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Teko:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/main.css?v=6" />
+</head>
+<body>
+  <div class="site-shell">
+    <!-- Top Website Navbar -->
+    <header class="site-header no-print">
+      <div class="header-inner">
+        <a href="#studio" class="brand" id="brand-home-link">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="22" height="22">
+              <path d="M9 5 C12 7 16 7 19 5 L25 9 L22 14 L19 12.5 L19 23 C16 24 12 24 9 23 L9 12.5 L6 14 L3 9 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <span class="brand-title">Atelier Kit House</span>
+            <span class="brand-sub">Bespoke Football Kits</span>
+          </div>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <button type="button" class="nav-link active" data-workspace="design-workspace">
+            Design Studio
+          </button>
+          <button type="button" class="nav-link" data-workspace="kit-room">
+            Templates &amp; Fitting Room
+          </button>
+          <button type="button" class="nav-link" data-workspace="order-space">
+            Team Orders <span class="badge-count" id="orders-count">0</span>
+          </button>
+        </nav>
+
+        <div class="header-actions">
+          <div class="dropdown-wrap">
+            <button type="button" class="btn btn-secondary" id="btn-export-menu">Download Shirt</button>
+            <div class="export-popover hidden" id="export-popover">
+              <button type="button" class="export-item" data-export="front-png">Front Render (.png)</button>
+              <button type="button" class="export-item" data-export="back-png">Back Render (.png)</button>
+              <button type="button" class="export-item" data-export="front-svg">Front Vector (.svg)</button>
+              <button type="button" class="export-item" data-export="back-svg">Back Vector (.svg)</button>
+              <button type="button" class="export-item" data-export="spec-json">Kit Specification (.json)</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary" id="btn-go-order">
+            Order Team Kit
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- SPACE 1 (MAIN WEBSITE LANDING): DESIGN STUDIO WORKSPACE -->
+    <main class="space-view active no-print" id="space-design-workspace" aria-label="Custom Jersey Design Studio">
+      <!-- Compact Studio Header Bar -->
+      <section class="site-hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="hero-kicker">Multi-Sport Pro Jersey Tailoring &bull; Football &bull; Basketball &bull; Volleyball</span>
+            <h1 class="hero-title">Custom Sports Jersey Studio</h1>
+          </div>
+          <div class="hero-quick-actions">
+            <div class="role-pill-bar" role="group" aria-label="Quick Kit Role">
+              <button type="button" class="role-toggle active" id="hero-role-outfield" data-hero-role="outfield">Outfield</button>
+              <button type="button" class="role-toggle" id="hero-role-goalkeeper" data-hero-role="goalkeeper">Goalkeeper</button>
+              <button type="button" class="role-toggle" id="hero-role-sleeveless" data-hero-sleeve="sleeveless">Sleeveless</button>
+            </div>
+            <button type="button" class="btn btn-brass btn-sm" id="btn-jump-writings">Writings &amp; Size</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Spacious Interactive Workspace -->
+      <section class="page-container" id="studio">
+        <div class="workspace-card-shell" id="design-workspace-mount"></div>
+      </section>
+
+      <!-- Website Feature Highlights -->
+      <section class="page-container features-band" aria-label="How Our Studio Works">
+        <div class="features-header">
+          <h2 class="editorial-title">Built Like a Real Football Kit House</h2>
+          <p class="editorial-sub">Everything you need to take a kit idea from sketch to full-squad matchday production.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>Your Own Pattern Structure</h3>
+            <p>Stack stripes, sashes, hoops, chevrons, arcs, or freehand brush strokes with 50-step Undo &amp; Redo until the shirt feels unmistakably yours.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>Your Writings &amp; Club Logos</h3>
+            <p>Type player names, squad numbers, sponsor copy, and collar mottos directly — or upload your own PNG/SVG club crest, sponsor, and sleeve badges.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>Outfield &amp; Goalkeeper Sizing</h3>
+            <p>Switch effortlessly to long-sleeve goalkeeper cuts with padded elbows, then submit your squad list to generate a printable production sheet.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- SPACE 2: TEMPLATES & FITTING ROOM -->
+    <section class="space-view no-print" id="space-kit-room" aria-label="Club Templates and Fitting Room">
+      <div class="page-container">
+        <div class="kit-room-grid">
+          <section class="fitting-pane" aria-label="Live Jersey Fitting Room">
+            <div class="fitting-intro">
+              <div>
+                <h2 class="editorial-title">Templates &amp; Fitting Room</h2>
+                <p class="editorial-sub">Browse ready-made pro club &amp; goalkeeper inspirations, preview matching shorts and socks, and customize every detail.</p>
+              </div>
+              <div class="role-pill-bar" role="group" aria-label="Player Position">
+                <button type="button" class="role-toggle active" id="hdr-role-outfield" data-quick-role="outfield">Outfield Player</button>
+                <button type="button" class="role-toggle" id="hdr-role-goalkeeper" data-quick-role="goalkeeper">Goalkeeper</button>
+              </div>
+            </div>
+
+            <div class="stage-controls-row">
+              <div class="segmented" role="group" aria-label="Shirt View">
+                <button type="button" class="seg-btn" data-view="front">Front</button>
+                <button type="button" class="seg-btn" data-view="back">Back</button>
+                <button type="button" class="seg-btn active" data-view="dual">Front &amp; Back</button>
+              </div>
+
+              <div class="stage-pill-status" id="stage-role-pill">Outfield • Short Sleeve</div>
+
+              <div class="segmented" role="group" aria-label="Room Backdrop">
+                <button type="button" class="seg-btn active" data-backdrop="linen">Studio Cream</button>
+                <button type="button" class="seg-btn" data-backdrop="oak">Clubhouse</button>
+                <button type="button" class="seg-btn" data-backdrop="turf">Match Turf</button>
+              </div>
+            </div>
+
+            <div class="jersey-stage backdrop-linen" id="jersey-stage">
+              <div class="jersey-grid view-dual" id="jersey-grid">
+                <figure class="jersey-card" id="card-front">
+                  <div class="jersey-svg-wrap" id="svg-front-mount"></div>
+                  <figcaption class="card-caption">Front</figcaption>
+                </figure>
+                <figure class="jersey-card" id="card-back">
+                  <div class="jersey-svg-wrap" id="svg-back-mount"></div>
+                  <figcaption class="card-caption">Back</figcaption>
+                </figure>
+              </div>
+
+              <div class="fullkit-drawer hidden" id="fullkit-drawer">
+                <div class="fullkit-label">Shorts &amp; Socks</div>
+                <div id="fullkit-svg-mount"></div>
+              </div>
+
+              <div class="stage-bottom-bar">
+                <span class="stage-tip">Click on the collar, crest, stripes, or text on the shirt to edit it.</span>
+                <button type="button" class="btn btn-sm btn-secondary" id="btn-toggle-fullkit">Show Shorts &amp; Socks</button>
+              </div>
+            </div>
+
+            <div class="stage-footer">
+              <div class="preset-label-row">
+                <span class="mini-heading">Club &amp; Goalkeeper Presets</span>
+                <div class="contrast-badge" id="contrast-badge"></div>
+              </div>
+              <div class="preset-strip" id="preset-strip" aria-label="Club Inspirations"></div>
+            </div>
+          </section>
+
+          <aside class="tailor-desk" aria-label="Kit Customization">
+            <nav class="step-tabs" role="tablist">
+              <button type="button" class="step-tab active" role="tab" data-tab="role">1. Cut &amp; Fit</button>
+              <button type="button" class="step-tab" role="tab" data-tab="design">2. Style</button>
+              <button type="button" class="step-tab" role="tab" data-tab="colors">3. Colors</button>
+              <button type="button" class="step-tab" role="tab" data-tab="writings">4. Writings &amp; Logo</button>
+            </nav>
+
+            <div class="desk-body" id="inspector-body"></div>
+
+            <div class="desk-footer">
+              <button type="button" class="btn btn-secondary" id="btn-open-design-ws">&larr; Open Design Studio</button>
+              <button type="button" class="btn btn-primary" id="btn-next-to-order">Order Team Kit &rarr;</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPACE 3: TEAM ORDER & BRIEF -->
+    <section class="space-view no-print" id="space-order-space" aria-label="Team Order and Kit Details">
+      <div class="order-space-shell" id="order-space-mount"></div>
+    </section>
+
+    <!-- Website Footer -->
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <div>
+          <strong>Atelier Kit House</strong>
+          <span>Custom Football Jerseys &bull; Outfield &amp; Goalkeeper Matchwear</span>
+        </div>
+        <div class="footer-links">
+          <button type="button" class="footer-link" data-workspace="design-workspace">Design Studio</button>
+          <button type="button" class="footer-link" data-workspace="kit-room">Club Templates</button>
+          <button type="button" class="footer-link" data-workspace="order-space">Submit Order</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Order Confirmation Receipt Modal -->
+    <div class="modal-backdrop hidden no-print" id="modal-backdrop"></div>
+
+    <section class="modal hidden" id="techpack-modal" role="dialog" aria-modal="true" aria-labelledby="techpack-title">
+      <div class="modal-header no-print">
+        <div>
+          <span class="eyebrow">KIT ORDER RECEIVED</span>
+          <h2 id="techpack-title">Your Production Tailoring Sheet</h2>
+        </div>
+        <button type="button" class="icon-close" id="close-techpack" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="techpack-content"></div>
+      <div class="modal-footer no-print">
+        <button type="button" class="btn btn-secondary" id="btn-print-techpack">Print / Save PDF</button>
+        <button type="button" class="btn btn-secondary" id="btn-dl-techpack-json">Download JSON</button>
+        <button type="button" class="btn btn-primary" id="btn-done-techpack">Done</button>
+      </div>
+    </section>
+
+    <div class="toast hidden no-print" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="/src/app.js?v=6"></script>
+</body>
+</html>
